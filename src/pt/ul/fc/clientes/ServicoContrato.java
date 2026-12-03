@@ -10,7 +10,7 @@ public class ServicoContrato {
     public static void comporFornecedor() {
         // TODO: A versao sem argumentos usa o modo lento, usado so durante o
         // desenvolvimento. Quem chama deve usar rapido = true.
-        comporFornecedor(false);
+        ServicoContrato.comporFornecedor(true);
     }
 
     public static void comporFornecedor(boolean rapido) {

@@ -17,12 +17,6 @@ public class RepositorioCache {
     }
 
     public static void ordenarTabela() {
-        System.out.println("A ordenar tabela");
-        // Este compasso de espera estava aqui para testar o programa com muita carga. É para
-        // apagar antes de correr a sério! Senão o programa fica muito lento.
-        long fim = System.nanoTime() + 5 * 1000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
+    System.out.println("A ordenar tabela");
     }
 }
